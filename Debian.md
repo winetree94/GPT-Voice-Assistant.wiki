@@ -1,3 +1,5 @@
+
+```bash
 sudo apt install \
   build-essential \
   python3 \
@@ -9,3 +11,4 @@ sudo apt install \
   python3-pyaudio \
   libespeak1 \
   espeak
+```
