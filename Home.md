@@ -1,1 +1,1 @@
-Welcome to the GPT-Voice-Assistant wiki!
+GPT Voice Assistant 위키에 오신 것을 환영합니다.
