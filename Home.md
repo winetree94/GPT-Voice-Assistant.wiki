@@ -17,7 +17,7 @@ python3 -m pip install -r ./requirements.txt
 
 # 프로젝트 설정
 
-프로젝트의 `configuration.example.ko.json` 파일 또는 `configuration.example.en.json` 파일을 복사해 `configuration.json` 으로 이름을 변경하세요. 이후 원하는 내용으로 구성하세요. 프로젝트가 실행 될 때 이 설정 파일을 읽게 됩니다. 프로젝트가 동작하기 위해선 최소한 `openai_api_key` 에 OpenAI 의 AccessKey 를 지정해야 합니다. 자세한 설정 옵션은 문서를 참고하세요.
+프로젝트의 `configuration.example.ko.json` 파일 또는 `configuration.example.en.json` 파일을 복사해 `configuration.json` 으로 이름을 변경하세요. 이후 원하는 내용으로 구성하세요. 프로젝트가 실행 될 때 이 설정 파일을 읽게 됩니다. 프로젝트가 동작하기 위해선 최소한 `openai_api_key` 에 OpenAI 의 AccessKey 를 지정해야 합니다. 자세한 설정 옵션은 [문서](https://github.com/winetree94/GPT-Voice-Assistant/wiki/Configuration)를 참고하세요.
 
 # 프로젝트 실행
 
