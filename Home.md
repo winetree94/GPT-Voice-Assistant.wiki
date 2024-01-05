@@ -1,4 +1,4 @@
-# First Step
+# 첫 단계
 
 GPT Voice Assistant 를 실행하기 위해서는 런타임인 python3 와 패키지 매니저인 pip 가 필요합니다.
 각 환경의 설치 지침에 따라 설치를 완료한 후 아래의 명령어를 사용해 프로젝트를 clone 받으세요.
@@ -13,4 +13,16 @@ git clone https://github.com/winetree94/GPT-Voice-Assistant.git
 
 ```bash
 python -m pip install -r ./requirements.txt
+```
+
+# 프로젝트 설정
+
+프로젝트의 `configuration.example.ko.json` 파일 또는 `configuration.example.en.json` 파일을 복사해 `configuration.json` 으로 이름을 변경하세요. 이후 원하는 내용으로 구성하세요. 프로젝트가 실행 될 때 이 설정 파일을 읽게 됩니다. 프로젝트가 동작하기 위해선 최소한 `openai_api_key` 에 OpenAI 의 AccessKey 를 지정해야 합니다. 자세한 설정 옵션은 문서를 참고하세요.
+
+# Start
+
+아래의 명령어를 통해 프로젝트를 실행할 수 있습니다. 기본 설정 템플릿을 사용한 경우 운영체제의 기본 지정된 마이크와 스피커가 사용됩니다.
+
+```bash
+python ./src/main.py
 ```
