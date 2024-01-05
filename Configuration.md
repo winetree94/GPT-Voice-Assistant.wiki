@@ -1,7 +1,7 @@
 
 `openai_api_key`
 
-OpenAI 에 가입 후 [OpenAI](https://platform.openai.com/api-keys)를 통해 발급받은 키를 지정해야 합니다.
+OpenAI 에 가입 후 [OpenAI](https://platform.openai.com/api-keys)를 통해 발급받은 키를 지정합니다. 필수 항목입니다.
 
 `openai_gpt_model`
 
@@ -13,7 +13,28 @@ GPT 가 사전에 입력받을 대화 내용을 지정합니다. 비서의 이�
 
 `language_code`
 
-Google TTS 에서 사용할 언어를 지정합니다.
+STT(Speech-To-Text)와 TTS(Text-To-Speech)에 사용할 언어를 지정합니다. 지원되는 언어 목록은 [Link](https://cloud.google.com/text-to-speech/docs/voices)를 확인하세요.
+
+`country_code`
+
+STT(Speech-To-Text)에 사용할 국가 코드를 지정합니다. 지원되는 코드 목록은 [Link](https://cloud.google.com/text-to-speech/docs/voices)를 확인하세요.
+
+
+`wake_words`
+
+음성 대화를 시작하기 위해 비서를 깨울 단어를 지정합니다. "시리야", "자비스" 등을 사용할 수 있습니다.
+
+`greeting_messages`
+
+음성 대화가 시작된 경우 비서가 응답할 메시지를 지정합니다. 비서 호출 시 지정한 메시지 중 하나가 랜덤하게 재생됩니다.
+
+`audio_input_device_id`
+
+음성 인식에 사용할 오디오 장치의 Index Id 를 지정합니다. 
+
+- `-2` 인 경우 운영체제의 기본 설정 마이크를 사용합니다.
+- `-1` 인 경우 앱 시작 시 `Prompt` 를 통해 오디오 장치를 직접 지정합니다.
+- 0 이상의 값인 경우 해당 오디오 장치를 사용함을 의미합니다.
 
 ```json
 {
