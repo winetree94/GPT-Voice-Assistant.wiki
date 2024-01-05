@@ -9,7 +9,7 @@ git clone https://github.com/winetree94/GPT-Voice-Assistant.git
 
 # 의존성 설치
 
-프로젝트의 의존성 설치를 위해 프로젝트 루트에서 아래의 명령어를 실행하세요. 설치 중 오류 발생 시 각 운영체제별 문서를 확인해주세요.
+프로젝트의 의존성 설치를 위해 프로젝트 루트에서 아래의 명령어를 실행하세요. 설치 중 오류 발생 시 각 운영체제 별 문서를 확인해주세요.
 
 ```bash
 python3 -m pip install -r ./requirements.txt
