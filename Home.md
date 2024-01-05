@@ -9,7 +9,7 @@ git clone https://github.com/winetree94/GPT-Voice-Assistant.git
 
 # 의존성 설치
 
-프로젝트는 PC의 오디오 장치를 제어하기 위해서 `PyAudio` 를 사용합니다. 각 운영체제 별로 해당 라이브러리의 [문서](https://pypi.org/project/PyAudio)를 참고하여 필요한 의존성을 설치해야 합니다.
+프로젝트는 PC의 오디오 장치를 제어하기 위해서 `PyAudio` 를 사용합니다. 각 운영체제 별로 해당 라이브러리의 [문서](https://pypi.org/project/PyAudio)를 참고하여 필요한 패키지를 설치해야 합니다.
 
 이후 프로젝트의 의존성 설치를 위해 프로젝트 루트에서 아래의 명령어를 실행하세요. 설치 중 오류 발생 시 각 운영체제 별 문서를 확인해주세요.
 
