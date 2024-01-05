@@ -1,3 +1,20 @@
+
+`openai_api_key`
+
+OpenAI 에 가입 후 [OpenAI](https://platform.openai.com/api-keys)를 통해 발급받은 키를 지정해야 합니다.
+
+`openai_gpt_model`
+
+GPT 에 사용할 모델을 지정합니다. GPT4 의 경우 응답 속도가 느려질 수 있습니다. [Link](https://platform.openai.com/docs/models) 를 통해 사용할 수 있는 전체 모델을 확인할 수 있습니다.
+
+`openai_gpt_instructions`
+
+GPT 가 사전에 입력받을 대화 내용을 지정합니다. 비서의 이름이나 답변의 길이 등을 지정할 수 있습니다. 자연스러운 문장 형태로 작성합니다.
+
+`language_code`
+
+Google TTS 에서 사용할 언어를 지정합니다.
+
 ```json
 {
     "openai_api_key": "YOUR_API_KEY_IS_HERE",
