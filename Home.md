@@ -12,7 +12,7 @@ git clone https://github.com/winetree94/GPT-Voice-Assistant.git
 프로젝트의 의존성 설치를 위해 프로젝트 루트에서 아래의 명령어를 실행하세요.
 
 ```bash
-python -m pip install -r ./requirements.txt
+python3 -m pip install -r ./requirements.txt
 ```
 
 # 프로젝트 설정
@@ -24,5 +24,5 @@ python -m pip install -r ./requirements.txt
 아래의 명령어를 통해 프로젝트를 실행할 수 있습니다. 기본 설정 템플릿을 사용한 경우 운영체제의 기본 지정된 마이크와 스피커가 사용됩니다.
 
 ```bash
-python ./src/main.py
+python3 ./src/main.py
 ```
